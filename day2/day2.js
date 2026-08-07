@@ -111,7 +111,7 @@ const zooPath = [
   },
 ];
 
-const zooName = "JS Terminal Zoo";
+const zooName = "Loki_Earth26Zoo";
 const visitor = new Visitor("Bank");
 
 const rl = createInterface({
