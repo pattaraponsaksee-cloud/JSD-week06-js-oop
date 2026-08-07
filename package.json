@@ -1,0 +1,11 @@
+{
+  "type": "module",
+  "scripts": {
+    "day1": "node day1/day1.js",
+    "day2": "node day2/day2.js",
+    "day3-fetch": "node day3/first-meet-fetch.js",
+    "day3-fetch-then": "node day3/first-meet-fetch-then.js",
+    "day3-fetch-callback": "node day3/first-meet-fetch-callback.js",
+    "day3-ninja": "node --env-file=.env day3/api-ninja-zoo.js"
+  }
+}
